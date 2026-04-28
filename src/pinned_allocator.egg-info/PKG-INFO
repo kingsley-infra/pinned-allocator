@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: pinned-allocator
+Version: 0.1.0
+Summary: PyTorch CUDA allocator backed by CPU pinned memory (zero HBM usage)
+Requires-Python: >=3.9
+Requires-Dist: torch>=2.0
